@@ -47,6 +47,7 @@
   <project path="external/libpng" name="android_external_libpng" groups="pdk" remote="derp" />
   <project path="external/libppd" name="android_external_libppd" groups="pdk" remote="derp" />
   <project path="external/llama.cpp" name="android_external_llama.cpp" remote="derp" />
+  <project path="external/skia" name="android_external_skia" groups="pdk,qcom_msm8x26" remote="derp" />
   <project path="external/wpa_supplicant_8" name="android_external_wpa_supplicant_8" groups="pdk" remote="derp" />
 
   <project path="device/lineage/sepolicy" name="android_device_derpfest_sepolicy" remote="derp" />
